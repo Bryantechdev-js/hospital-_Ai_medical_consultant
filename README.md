@@ -28,6 +28,7 @@ MediAssist AI is a comprehensive AI-powered medical consultation chatbot designe
 ## 🚀 Quick Start
 
 ### Prerequisites
+
 - Python 3.8+
 - MongoDB instance
 - Redis/Upstash account
@@ -63,6 +64,7 @@ python app/main.py
 ```
 
 **Access Points:**
+
 - API Docs: http://localhost:8000/docs
 - ReDoc: http://localhost:8000/redoc
 - Health Check: http://localhost:8000/api/health
@@ -73,16 +75,16 @@ python app/main.py
 
 ### Completed Phases (4/20)
 
-| Phase | Component | Status | Tests | Coverage |
-|-------|-----------|--------|-------|----------|
-| **1** | Core Infrastructure | ✅ Complete | 82 | 95%+ |
-| **2** | Database & Cache | ✅ Complete | 52 | 85%+ |
-| **3** | Authentication | ✅ Complete | 45 | 90%+ |
-| **4** | Chat Models | ✅ Complete | 17 | 88%+ |
-| **5-7** | AI & RAG | ⏳ Planned | - | - |
-| **8-11** | Chat Features | ⏳ Planned | - | - |
-| **12-15** | Analytics & Admin | ⏳ Planned | - | - |
-| **16-20** | Deployment | ⏳ Planned | - | - |
+| Phase     | Component           | Status      | Tests | Coverage |
+| --------- | ------------------- | ----------- | ----- | -------- |
+| **1**     | Core Infrastructure | ✅ Complete | 82    | 95%+     |
+| **2**     | Database & Cache    | ✅ Complete | 52    | 85%+     |
+| **3**     | Authentication      | ✅ Complete | 45    | 90%+     |
+| **4**     | Chat Models         | ✅ Complete | 17    | 88%+     |
+| **5-7**   | AI & RAG            | ⏳ Planned  | -     | -        |
+| **8-11**  | Chat Features       | ⏳ Planned  | -     | -        |
+| **12-15** | Analytics & Admin   | ⏳ Planned  | -     | -        |
+| **16-20** | Deployment          | ⏳ Planned  | -     | -        |
 
 ### Test Results
 
@@ -99,16 +101,16 @@ python app/main.py
 
 ### Technology Stack
 
-| Layer | Technology | Version |
-|-------|-----------|---------|
-| **Web Framework** | FastAPI | 0.110.0+ |
-| **ASGI Server** | Uvicorn | 0.29.0+ |
-| **Data Validation** | Pydantic | 2.7.1+ |
-| **Database** | MongoDB + Motor | 3.3.2+ |
-| **ODM** | Beanie | 2.1.0 |
-| **Cache** | Redis | 5.0.4+ |
-| **Security** | JWT + Argon2 | 3.3.0+ / 23.1.0+ |
-| **Testing** | pytest | 9.0.3+ |
+| Layer               | Technology      | Version          |
+| ------------------- | --------------- | ---------------- |
+| **Web Framework**   | FastAPI         | 0.110.0+         |
+| **ASGI Server**     | Uvicorn         | 0.29.0+          |
+| **Data Validation** | Pydantic        | 2.7.1+           |
+| **Database**        | MongoDB + Motor | 3.3.2+           |
+| **ODM**             | Beanie          | 2.1.0            |
+| **Cache**           | Redis           | 5.0.4+           |
+| **Security**        | JWT + Argon2    | 3.3.0+ / 23.1.0+ |
+| **Testing**         | pytest          | 9.0.3+           |
 
 ### Core Modules
 
@@ -143,11 +145,13 @@ app/
 ## 📖 Documentation
 
 ### Getting Started
+
 - [Quick Start Guide](QUICKSTART.md) - 5-minute setup
 - [Verification Report](VERIFICATION_REPORT.md) - Test & status details
 - [Implementation Summary](.kiro/IMPLEMENTATION_SUMMARY.md) - Comprehensive overview
 
 ### Technical Documentation
+
 - [Requirements](.kiro/specs/mediassist-ai-core/requirements.md) - Business requirements
 - [Design Document](.kiro/specs/mediassist-ai-core/design.md) - Technical architecture
 - [API Specifications](.kiro/specs/mediassist-ai-core/design.md#section-6-api-design) - Complete API docs
@@ -157,24 +161,28 @@ app/
 ## 🔐 Security Features
 
 ### Authentication
+
 - JWT token-based authentication
 - 1-hour token expiration (configurable)
 - Refresh token support
 - Secure token verification
 
 ### Authorization
+
 - Role-Based Access Control (RBAC)
 - Three roles: patient, staff, admin
 - Middleware-level enforcement
 - Resource-level permissions
 
 ### Password Security
+
 - Argon2-CFI hashing algorithm
 - No plain text storage
 - Salted hash generation
 - Secure verification
 
 ### Data Protection
+
 - Environment variable management
 - Secrets handling
 - Encrypted credentials
@@ -185,6 +193,7 @@ app/
 ## 🧪 Testing
 
 ### Run All Tests
+
 ```bash
 # Basic test run
 pytest app/test/unit -v
@@ -200,41 +209,46 @@ ptw app/test/unit -- -v
 ```
 
 ### Test Coverage
+
 - **Total Tests**: 196
 - **Pass Rate**: 100% ✅
 - **Code Coverage**: 85%
 - **Lines Covered**: 1295 / 1515
 
 ### Test Categories
+
 1. **Unit Tests** (13 modules)
-   - App initialization
-   - Auth schemas & security
-   - Database models
-   - Configuration
-   - Logging
+    - App initialization
+    - Auth schemas & security
+    - Database models
+    - Configuration
+    - Logging
 
 2. **Integration Tests** (Queued for Phase 18)
-   - Chat flow
-   - Document ingestion
-   - RAG pipeline
+    - Chat flow
+    - Document ingestion
+    - RAG pipeline
 
 ---
 
 ## 🚀 API Endpoints
 
 ### Status & Health
+
 ```
 GET /                     Welcome message
 GET /api/health          Health check
 ```
 
 ### Authentication
+
 ```
 POST /api/auth/login     User login (Phase 3 ✅)
 POST /api/auth/refresh   Token refresh
 ```
 
 ### Chat (Coming Phase 8)
+
 ```
 POST /api/chat/send              Send message
 GET /api/chat/history/{id}       Get conversation
@@ -243,6 +257,7 @@ GET /api/chat/conversations      List conversations
 ```
 
 ### Documents (Coming Phase 10)
+
 ```
 POST /api/documents/upload       Upload document (admin)
 GET /api/documents/list          List documents
@@ -250,12 +265,14 @@ DELETE /api/documents/{id}       Delete document
 ```
 
 ### Analytics (Coming Phase 12)
+
 ```
 GET /api/analytics/dashboard     Get analytics
 GET /api/analytics/{id}          Conversation analytics
 ```
 
 ### Admin (Coming Phase 15)
+
 ```
 POST /api/admin/users/{id}/ban   Ban user
 GET /api/admin/system-health     System health
@@ -265,20 +282,21 @@ GET /api/admin/system-health     System health
 
 ## 📊 Performance Targets
 
-| Metric | Target | Status |
-|--------|--------|--------|
-| Cache Hit Response | <100ms | ✅ <10ms achieved |
-| AI Generation Response | <8s | ⏳ Phase 6 implementation |
-| Health Check | <100ms | ✅ <10ms achieved |
-| DB Connection Pool | 10-100 | ✅ Configured |
-| Test Suite | <30s | ✅ 3.68s achieved |
-| Code Coverage | 80%+ | ✅ 85% achieved |
+| Metric                 | Target | Status                    |
+| ---------------------- | ------ | ------------------------- |
+| Cache Hit Response     | <100ms | ✅ <10ms achieved         |
+| AI Generation Response | <8s    | ⏳ Phase 6 implementation |
+| Health Check           | <100ms | ✅ <10ms achieved         |
+| DB Connection Pool     | 10-100 | ✅ Configured             |
+| Test Suite             | <30s   | ✅ 3.68s achieved         |
+| Code Coverage          | 80%+   | ✅ 85% achieved           |
 
 ---
 
 ## 🛠️ Configuration
 
 ### Environment Variables
+
 ```bash
 # Database
 MONGODB_URL=mongodb+srv://user:pass@cluster.mongodb.net
@@ -305,12 +323,14 @@ CORS_ORIGINS=["http://localhost:3000"]
 ## 📋 Requirements
 
 ### System Requirements
+
 - Python 3.8+
 - 2GB RAM minimum
 - 500MB disk space
 - Network access to MongoDB and Redis
 
 ### External Services
+
 - MongoDB 4.4+
 - Redis 6.0+ (or Upstash)
 - OpenRouter API (for AI features)
@@ -320,6 +340,7 @@ CORS_ORIGINS=["http://localhost:3000"]
 ## 🐛 Troubleshooting
 
 ### Tests Failing
+
 ```bash
 # Check Python path
 export PYTHONPATH=.
@@ -329,6 +350,7 @@ pytest app/test/unit -vv --tb=short
 ```
 
 ### Connection Issues
+
 ```bash
 # Verify MongoDB
 mongodb --version
@@ -340,6 +362,7 @@ redis-cli ping
 ```
 
 ### Import Errors
+
 ```bash
 # Reinstall dependencies
 pip install -r app/requirement.txt --upgrade
@@ -353,6 +376,7 @@ python -c "from app.main import app; print('OK')"
 ## 📚 Development Workflow
 
 ### Adding New Features
+
 1. Write failing tests first (TDD)
 2. Implement feature code
 3. Verify tests pass
@@ -360,12 +384,14 @@ python -c "from app.main import app; print('OK')"
 5. Update documentation
 
 ### Running Development Server
+
 ```bash
 # Development with auto-reload
 uvicorn app.main:app --reload --host 0.0.0.0 --port 8000
 ```
 
 ### Building for Production
+
 ```bash
 # Build Docker image
 docker build -t mediassist-ai:latest -f app/Dockerfile .
@@ -379,6 +405,7 @@ docker-compose -f app/Docker-compose.yml up
 ## 🤝 Contributing
 
 ### Code Standards
+
 - Follow PEP 8
 - Use type hints
 - Add docstrings
@@ -386,6 +413,7 @@ docker-compose -f app/Docker-compose.yml up
 - All tests must pass
 
 ### Pull Request Process
+
 1. Fork repository
 2. Create feature branch
 3. Add tests for changes
@@ -403,6 +431,7 @@ This project is proprietary and confidential. All rights reserved.
 ## 📞 Support & Contact
 
 For issues, questions, or contributions:
+
 1. Check documentation in `.kiro/specs/`
 2. Review test output: `pytest app/test/unit -v`
 3. Check application logs
@@ -413,24 +442,28 @@ For issues, questions, or contributions:
 ## 🎯 Roadmap
 
 ### Phase 5-7: AI & Vector Search (Next)
+
 - [ ] OpenRouter AI integration
 - [ ] ChromaDB vector database
 - [ ] Embedding generation
 - [ ] RAG pipeline
 
 ### Phase 8-11: Chat Features
+
 - [ ] Real-time chat flow
 - [ ] Document ingestion
 - [ ] Response streaming
 - [ ] Conversation management
 
 ### Phase 12-15: Analytics & Operations
+
 - [ ] Analytics dashboard
 - [ ] Feedback collection
 - [ ] Admin console
 - [ ] User management
 
 ### Phase 16-20: Deployment & Hardening
+
 - [ ] Kubernetes deployment
 - [ ] Monitoring & alerting
 - [ ] Load balancing
@@ -474,6 +507,8 @@ Before deployment, verify:
 **Version**: 0.1.0  
 **Maintainer**: MediAssist AI Team
 
-#   h o s p i t a l - _ A i _ m e d i c a l _ c o n s u l t a n t  
- #   h o s p i t a l - _ A i _ m e d i c a l _ c o n s u l t a n t  
+#   h o s p i t a l - * A i * m e d i c a l * c o n s u l t a n t 
+ 
+ #   h o s p i t a l - * A i * m e d i c a l * c o n s u l t a n t 
+ 
  
