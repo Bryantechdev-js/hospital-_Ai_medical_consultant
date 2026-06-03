@@ -507,8 +507,6 @@ Before deployment, verify:
 **Version**: 0.1.0  
 **Maintainer**: MediAssist AI Team
 
-#   h o s p i t a l - * A i * m e d i c a l * c o n s u l t a n t 
- 
- #   h o s p i t a l - * A i * m e d i c a l * c o n s u l t a n t 
- 
- 
+# hospital-*Ai*medical*consultant
+
+Contributor: tchamidaryl@gmail.com
